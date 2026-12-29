@@ -1,6 +1,6 @@
 cask "paddy" do
-  version "2.53.1"
-  sha256 "2cfcb35de33bce3547bfc98be43157ff08d453446315d168de64ec051b4ec89a"
+  version "2.54.0"
+  sha256 "64ecab83cd4ebf2c058f4cc174ad20511a3323a06ef80e45c622671f21446553"
 
   url "https://github.com/NongfookZ/homebrew-paddy/releases/download/v#{version}/Paddy-#{version}.dmg"
   name "Paddy"
